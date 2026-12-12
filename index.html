@@ -49,9 +49,8 @@
   <button class="btn" id="editBtn">Редактировать в Google Sheets</button>
 
   <script>
-    // === ВСТАВЬТЕ СВОИ ССЫЛКИ ===
-    const CSV_URL = "ВАША_ССЫЛКА_НА_CSV";           // из шага 1 (опубликованный CSV)
-    const SHEETS_URL = "ВАША_ОБЫЧНАЯ_ССЫЛКА_НА_ТАБЛИЦУ"; // для редактирования
+    const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSC98ZLw8QWJ_trIGuJtUOksA4fY397GaPMMDwJR7UFqemgKFxqz4TY9yAR-d41v3j7VS-ew4c_pJm4/pub?output=csv";          
+    const SHEETS_URL = "https://docs.google.com/spreadsheets/d/1KBbI89vPuXfARbzF7P0lXZonPFcF7u8Mv5l-vZMNMIE/edit?gid=0#gid=0";
 
     Telegram.WebApp.ready();
     Telegram.WebApp.expand();
@@ -84,6 +83,11 @@
         document.getElementById("loading").textContent = "Ошибка загрузки. Проверьте ссылку на CSV.";
       }
     }
+
+    loadTable();
+  </script>
+</body>
+</html>
 
     loadTable();
   </script>
